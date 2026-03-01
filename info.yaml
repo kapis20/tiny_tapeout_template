@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
   wokwi_id:    456874719499576321       # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title:        "Kacper's First TinyTapeout Design"      # Project title
+  title:        "1-bit counter and 2-to-4 decoder"      # Project title
   author:       "Kacper Sikorski"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "This is the design for TinyTapeout Workshop held in Sheffield, UK"      # One line description of what your project does
+  description:  "A simple digital demo with a 1-bit D flip-flop counter and a separate 2-to-4 decoder with LED outputs."      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -16,24 +16,24 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "10Hz clock input"
+  ui[1]: "RST_N"
   ui[2]: ""
   ui[3]: ""
   ui[4]: ""
   ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[6]: "Decoder input A"
+  ui[7]: "Decoder input B"
 
   # Outputs
-  uo[0]: ""
+  uo[0]: "1-bit counter output Q"
   uo[1]: ""
   uo[2]: ""
   uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[4]: "Decoder output Y0"
+  uo[5]: "Decoder output Y1"
+  uo[6]: "Decoder output Y2"
+  uo[7]: "Decoder output Y3"
 
   # Bidirectional pins
   uio[0]: ""
